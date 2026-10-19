@@ -1,0 +1,16 @@
+print('\n Вариант 12. Частота среза RC-фильтра \n f = 1/(2 * pi * R * C)')
+print('Введите pi')
+pi = float(input())
+print('Введите R')
+R = float(input())
+print('Введите C')
+C = float(input())
+print(type(pi))
+print(type(R))
+print(type(C))
+if ((type(pi) != float) or (type(R) != float) or (type(C) != float)):
+    print('Ваши данные не вещественные! напишите ещё раз в типа данных float')
+else:
+    print('pi = ', pi, '\n R = ', R, '\n C = ', C)
+    f = 1/(2 * pi * R * C)
+    print('f = ', f)
